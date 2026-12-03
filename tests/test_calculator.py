@@ -1,10 +1,15 @@
 import pytest
 
-from src.calculator import add, div, mul
+from src.calculator import add, div, mul, sub
 
 
 def test_add():
     assert add(2, 3) == 5
+
+
+def test_sub():
+    assert sub(5, 3) == 2
+    assert sub(0, 7) == -7
 
 
 def test_mul():
